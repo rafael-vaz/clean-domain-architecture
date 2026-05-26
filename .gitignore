@@ -1,0 +1,58 @@
+## Dependencies
+node_modules/
+
+## Build outputs
+dist/
+build/
+coverage/
+.nyc_output/
+
+## TypeScript
+*.tsbuildinfo
+
+## Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+## Environment files
+.env
+.env.*
+!.env.example
+
+## Test artifacts
+test-results/
+playwright-report/
+vitest-report/
+
+## Tooling caches
+.cache/
+.eslintcache
+.parcel-cache/
+.vite/
+
+## Package manager files (optional local state)
+.pnpm-store/
+.npm/
+
+## IDE / Editor
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+.idea/
+*.swp
+*.swo
+
+## OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+## Temporary files
+tmp/
+temp/
+*.tmp
